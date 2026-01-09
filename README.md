@@ -26,4 +26,22 @@ Projektin verkkoversio on saatavilla GitHub Pagesissa:
 
 ---
 
+## 📋 Projektiraportti
+
+### Mitä tein
+- Rakensin portfolio-sivun HTML:llä, CSS:llä ja JavaScriptillä
+- Lisäsin kuvat ja julkaisin sivun GitHub Pagesissa
+- Käytin Git-versionhallintaa koko projektin ajan
+
+### Mitä opin
+- Web-sivun rakentamisen perusteita (HTML/CSS/JS)
+- GitHub Pages julkaisun käyttöä
+- Git-komentojen (add, commit, push) käyttöä
+
+### Mikä oli haastavaa
+- JavaScript-toimintojen vianmääritys
+- CSS-tyylien säätäminen
+
+---
+
 Tekijä: Otto Puttonen
