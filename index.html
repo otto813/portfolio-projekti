@@ -12,13 +12,13 @@
         <img src="img/mitsu.jpg" alt="Projektin bannerikuva" width="100%">
         <img src="img/profiili.jpg" alt="Oma profiilikuva" width="300">
     </header>
-    
+
     <main>
         <section id="esittely">
             <h2>Esittely</h2>
             <p>Olen Otto Puttonen ja opiskelen tieto-ja viestintätekniikkaa äänekoskella poke piilolassa.</p>
         </section>
-        
+
         <section id="osaaminen">
             <h2>Osaaminen</h2>
             <ul>
@@ -28,20 +28,30 @@
                 <li>Git ja GitHub</li>
             </ul>
         </section>
-        
+
         <section id="projektit">
             <h2>Projektit</h2>
             <p>Tähän tulee kurssin aikana tehtyjä projekteja.</p>
         </section>
-        
+
         <section id="yhteystiedot">
             <h2>Yhteystiedot</h2>
             <p>Sähköposti: Puttonenotto08@gmail.com</p>
         </section>
+        
+        <section id="interaktiivinen">
+            <h2>Kokeile JavaScriptiä</h2>
+            <button onclick="naytaTervehdys()">Näytä tervehdys</button>
+            <button onclick="muutaOtsikko()">Vaihda otsikon väriä</button>
+            <button onclick="laskeKlikkaukset()">Laske klikkaukset</button>
+            <p id="laskuri">Klikkauksia: 0</p>
+        </section>
     </main>
-    
+
     <footer>
         <p>&copy; 2026 Otto</p>
     </footer>
+    
+    <script src="js/script.js"></script>
 </body>
 </html>
